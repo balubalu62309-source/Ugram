@@ -1,0 +1,6 @@
+{
+  "name": "ConnectVerse",
+  "description": "A high-fidelity full-stack communication and social media platform combining messaging, short-videos, stories, and creator monetization, supercharged by Gemini AI recommendations and content moderation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
